@@ -5,23 +5,15 @@ CodeIgniter 3 integration for
 describe the schema in PHP or DBML, review the plan with `ddm-ci3 plan`, apply it with
 `ddm-ci3 apply`. The connection comes from the application's own `config/database.php`.
 
-> Status: early development. Not on Packagist yet; install from GitHub.
+> Stable since 1.0.0 and versioned with [Semantic Versioning](https://semver.org), like the core package.
 
 Requires PHP 8.4+. CodeIgniter itself is never booted: the adapter only reads the
 application's config files, so it does not depend on the framework's version.
 
 ## Installation
 
-```json
-{
-    "repositories": [
-        { "type": "vcs", "url": "https://github.com/erickcomp/php-declarative-database-migrations" },
-        { "type": "vcs", "url": "https://github.com/erickcomp/codeigniter3-declarative-database-migrations" }
-    ],
-    "require": {
-        "erickcomp/codeigniter3-declarative-database-migrations": "dev-master"
-    }
-}
+```bash
+composer require erickcomp/codeigniter3-declarative-database-migrations
 ```
 
 To use the runtime API inside the application, turn on Composer's autoloader in

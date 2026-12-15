@@ -13,9 +13,19 @@
         "doctrine",
         "dbal"
     ],
+    "homepage": "https://github.com/erickcomp/codeigniter3-declarative-database-migrations",
+    "authors": [
+        {
+            "name": "Erick de Azevedo Lima"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/erickcomp/codeigniter3-declarative-database-migrations/issues",
+        "source": "https://github.com/erickcomp/codeigniter3-declarative-database-migrations"
+    },
     "require": {
         "php": ">=8.4",
-        "erickcomp/php-declarative-database-migrations": "dev-master",
+        "erickcomp/php-declarative-database-migrations": "^1.0",
         "symfony/console": "^7.3 || ^8.0"
     },
     "require-dev": {
@@ -27,12 +37,6 @@
         "ext-sqlite3": "For the sqlite3 driver of CodeIgniter",
         "ext-sqlsrv": "For the sqlsrv driver of CodeIgniter"
     },
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/erickcomp/php-declarative-database-migrations"
-        }
-    ],
     "autoload": {
         "psr-4": {
             "ErickComp\\CodeIgniter3DeclarativeDatabaseMigrations\\": "src/"
@@ -43,10 +47,11 @@
             "ErickComp\\CodeIgniter3DeclarativeDatabaseMigrations\\Tests\\": "tests/"
         }
     },
-    "bin": ["bin/ddm-ci3"],
+    "bin": [
+        "bin/ddm-ci3"
+    ],
     "config": {
         "sort-packages": true
     },
-    "minimum-stability": "dev",
-    "prefer-stable": true
+    "minimum-stability": "stable"
 }

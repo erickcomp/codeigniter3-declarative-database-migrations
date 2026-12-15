@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace ErickComp\CodeIgniter3DeclarativeDatabaseMigrations\Console;
 
+use Composer\InstalledVersions;
 use ErickComp\CodeIgniter3DeclarativeDatabaseMigrations\DeclarativeMigrations;
 use ErickComp\DeclarativeDatabaseMigrations\Console\ApplyCommand;
 use ErickComp\DeclarativeDatabaseMigrations\Console\ConfigFile;
@@ -30,7 +31,10 @@ final class ConsoleApplication extends Application
 
     public function __construct()
     {
-        parent::__construct('Declarative Database Migrations for CodeIgniter 3');
+        parent::__construct(
+            'Declarative Database Migrations for CodeIgniter 3',
+            InstalledVersions::getPrettyVersion('erickcomp/codeigniter3-declarative-database-migrations') ?? 'unknown',
+        );
 
         $loader = static fn (InputInterface $input): ConfigFile => DeclarativeMigrations::fromApplication(
             self::applicationPath($input),
