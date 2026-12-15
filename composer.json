@@ -1,0 +1,52 @@
+{
+    "name": "erickcomp/codeigniter3-declarative-database-migrations",
+    "description": "CodeIgniter 3 adapter for erickcomp/php-declarative-database-migrations: declarative schema, reviewable plans, a console command that reads the application's database config.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "codeigniter",
+        "codeigniter3",
+        "database",
+        "migrations",
+        "schema",
+        "declarative",
+        "doctrine",
+        "dbal"
+    ],
+    "require": {
+        "php": ">=8.4",
+        "erickcomp/php-declarative-database-migrations": "dev-master",
+        "symfony/console": "^7.3 || ^8.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.0"
+    },
+    "suggest": {
+        "ext-mysqli": "For the mysqli driver of CodeIgniter",
+        "ext-pgsql": "For the postgre driver of CodeIgniter",
+        "ext-sqlite3": "For the sqlite3 driver of CodeIgniter",
+        "ext-sqlsrv": "For the sqlsrv driver of CodeIgniter"
+    },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/erickcomp/php-declarative-database-migrations"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "ErickComp\\CodeIgniter3DeclarativeDatabaseMigrations\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ErickComp\\CodeIgniter3DeclarativeDatabaseMigrations\\Tests\\": "tests/"
+        }
+    },
+    "bin": ["bin/ddm-ci3"],
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
